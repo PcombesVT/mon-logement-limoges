@@ -101,7 +101,19 @@
   </url>
   <url>
     <loc>https://www.mon-logement-limoges.fr/t2-duplex-place-manigne-limoges</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.mon-logement-limoges.fr/t2-35m2-grandes-pousses-limoges</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.mon-logement-limoges.fr/t2-44m2-victor-hugo-limoges</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
